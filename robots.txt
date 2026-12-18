@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://firstcoastwebco.com/sitemap.xml
